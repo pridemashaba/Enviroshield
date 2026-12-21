@@ -163,7 +163,7 @@ export default function AboutPage() {
               </p>
               <p>
                 He holds a Bachelor&rsquo;s degree in Environmental Health from the University of Johannesburg and is
-                currently pursuing a Master of Science in Environmental Health. His professional experience spans public
+                currently pursuing a Master of Health Sciences in Environmental Health. His professional experience spans public
                 health practice within the Limpopo Department of Health&rsquo;s Malaria Control Programme, as well as
                 higher education, where he currently serves as an Occupational Health and Safety Assistant Lecturer and
                 Laboratory Instructor at the University of Johannesburg.
