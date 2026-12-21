@@ -18,7 +18,12 @@ const INDUSTRIES = [
     name: "Manufacturing & Industrial",
     description:
       "Factory and plant environments with machinery, production lines and workplace safety obligations.",
-    focus: ["Machine guarding", "Noise and hearing conservation", "Manual handling", "Emergency preparedness"],
+    focus: [
+      "Occupational Health and Safety Management",
+      "Occupational Hygiene and Workplace Health",
+      "Environmental Management and Compliance",
+      "Legislative Compliance, Auditing and Training",
+    ],
   },
   {
     name: "Construction & Engineering",
