@@ -22,10 +22,26 @@ export default function AboutPage() {
           <Breadcrumbs items={[{ label: "Home", href: "/" }, { label: "About Us", href: "/about" }]} />
           <div className="mt-6 text-center">
             <h1 className="text-4xl font-bold text-deep tracking-tight mb-4">About Us</h1>
-            <p className="text-lg text-slate-600 max-w-2xl mx-auto">
-              {BRAND.name} is a professional consulting practice dedicated to
-              occupational health, safety and environmental management.
-            </p>
+            <div className="text-lg text-slate-600 leading-relaxed max-w-3xl mx-auto space-y-4">
+              <p>
+                EnviroShield Consulting is a professional consultancy
+                specialising in Environmental Health, Occupational Health and
+                Safety (OHS), and training and capacity building. The business
+                supports organisations in identifying environmental and
+                occupational hazards, understanding applicable legal and other
+                requirements, improving workplace conditions, strengthening risk
+                management practices and promoting healthier, safer and more
+                sustainable operations.
+              </p>
+              <p>
+                The consultancy delivers practical, evidence-informed
+                and client-focused services through assessments, inspections,
+                compliance support, documentation, advisory services and
+                workplace learning interventions. Its services are tailored
+                to the size, activities, risk profile and operational needs of
+                each client.
+              </p>
+            </div>
           </div>
         </div>
       </section>
