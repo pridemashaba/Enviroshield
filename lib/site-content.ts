@@ -5,9 +5,18 @@ export type ServiceId =
   | "environmental-health"
   | "training-capacity-building"
 
+export interface PhotoCredit {
+  author: string
+  sourceUrl: string
+  license: string
+  licenseUrl: string
+}
+
 export interface PageImage {
   src: string
   alt: string
+  /** Shown on the photo when its licence requires attribution. */
+  credit?: PhotoCredit
 }
 
 export interface ServiceContent {
@@ -30,7 +39,16 @@ export const SERVICE_CONTENT: Record<ServiceId, ServiceContent> = {
     id: "occupational-health-safety",
     title: "Occupational Health & Safety",
     href: "/services/occupational-health-safety",
-    image: { src: "/images/service-occupational-health-safety.jpg", alt: "Two safety inspectors in hard hats reviewing a checklist and taking notes on an industrial site" },
+    image: {
+      src: "/images/service-ohs-dam-construction-team.jpg",
+      alt: "Construction team in hard hats, reflective overalls and gloves building a stone wall at a dam site, watched by a supervisor",
+      credit: {
+        author: "Shahir Chundra",
+        sourceUrl: "https://commons.wikimedia.org/wiki/File:Dam_construction.jpg",
+        license: "CC BY-SA 4.0",
+        licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/",
+      },
+    },
     summary:
       "Workplace inspections, risk assessments, compliance support, safety documentation and awareness programmes designed to protect workers and meet regulatory obligations.",
     intro:
@@ -111,7 +129,16 @@ export const SERVICE_CONTENT: Record<ServiceId, ServiceContent> = {
     id: "environmental-health",
     title: "Environmental Health",
     href: "/services/environmental-health",
-    image: { src: "/images/service-environmental-health.jpg", alt: "Environmental scientists in life jackets collecting a water sample from a boat" },
+    image: {
+      src: "/images/service-environmental-health-greywater-sampling.jpg",
+      alt: "Environmental health researcher in protective gloves pouring a household greywater sample into a sample bottle",
+      credit: {
+        author: "Laura Kraft / SuSanA Secretariat",
+        sourceUrl: "https://commons.wikimedia.org/wiki/File:Greywater_sampling_peri_urban_areas_Nukuru_(4634602601).jpg",
+        license: "CC BY 2.0",
+        licenseUrl: "https://creativecommons.org/licenses/by/2.0/",
+      },
+    },
     summary:
       "Environmental health assessments, hygiene, sanitation and waste management services that safeguard communities and natural environments.",
     intro:

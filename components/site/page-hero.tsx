@@ -1,5 +1,6 @@
 import Image from "next/image"
 import { Breadcrumbs } from "@/components/layout/breadcrumbs"
+import { PhotoCredit } from "@/components/site/photo-credit"
 import { Container } from "@/components/site/section"
 import type { PageImage } from "@/lib/site-content"
 import { cn } from "@/lib/utils"
@@ -36,6 +37,7 @@ export function PageHero({
               sizes="(min-width: 1280px) 600px, (min-width: 1024px) 50vw, 100vw"
               className="object-cover"
             />
+            {image.credit && <PhotoCredit credit={image.credit} />}
           </div>
         )}
       </Container>

@@ -1,4 +1,5 @@
 import Image from "next/image"
+import { PhotoCredit } from "@/components/site/photo-credit"
 import { ButtonLink } from "@/components/site/button-link"
 import { CtaBand } from "@/components/site/cta-band"
 import { PageHero } from "@/components/site/page-hero"
@@ -46,6 +47,7 @@ export default function ServicesPage() {
                 sizes="(min-width: 1280px) 580px, (min-width: 1024px) 50vw, 100vw"
                 className="object-cover"
               />
+              {service.image.credit && <PhotoCredit credit={service.image.credit} />}
             </div>
             <div>
               <h2 className="text-balance text-3xl font-semibold tracking-tight text-navy">{service.title}</h2>
