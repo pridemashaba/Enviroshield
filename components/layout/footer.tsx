@@ -102,7 +102,7 @@ export function Footer({ currentYear }: FooterProps) {
 
         <div className="border-t border-slate-800 pt-8 flex flex-col md:flex-row justify-between items-center gap-6">
           <p className="text-xs text-slate-500">
-            &copy; {currentYear} {BRAND.name}. All rights reserved.
+            &copy; {currentYear} {BRAND.name} All rights reserved.
           </p>
           <div className="flex items-center gap-4 text-xs text-slate-500">
             <Link href="/request-quote" className="hover:text-gold transition-colors">

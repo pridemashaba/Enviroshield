@@ -1,5 +1,6 @@
 import type { Metadata } from "next"
 import * as React from "react"
+import { Mail, MapPin, Phone } from "lucide-react"
 import { Breadcrumbs } from "@/components/layout/breadcrumbs"
 import { BRAND } from "@/lib/constants"
 import { ContactFormClient } from "@/components/contact-form-client"
@@ -71,9 +72,9 @@ function ContactItem({
   href?: string
 }) {
   const Icons: Record<string, React.ComponentType<{ className?: string }>> = {
-    mail: () => <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}><path strokeLinecap="round" strokeLinejoin="round" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" /></svg>,
-    phone: () => <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}><path strokeLinecap="round" strokeLinejoin="round" d="M3 5a2 2 0 012-2h3.28a1 1 0 011 1.748l-.848 1.485a4 4 0 00-1.134 1.134l-1.485.848a1 1 0 01-1.748 1v3.28a2 2 0 01-2 2h-1v3.414a2 2 0 01-2 2H7.258a1 1 0 01-.707-.293l-1.414-1.414A1 1 0 015 12.286V8.714a2 2 0 012-2z" /></svg>,
-    "map-pin": () => <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}><path strokeLinecap="round" strokeLinejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" /></svg>,
+    mail: Mail,
+    phone: Phone,
+    "map-pin": MapPin,
   }
   const Icon = Icons[icon] || Icons["map-pin"]
 
