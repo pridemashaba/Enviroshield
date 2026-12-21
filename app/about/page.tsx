@@ -34,12 +34,21 @@ export default function AboutPage() {
         <div className="mx-auto max-w-7xl px-6 sm:px-8 lg:px-12">
           <div className="grid lg:grid-cols-2 gap-16 items-center">
             <div className="space-y-6">
-              <h2 className="text-3xl font-bold text-deep tracking-tight">Our Mission</h2>
+              <h2 className="text-3xl font-bold text-deep tracking-tight">Our Vision</h2>
               <p className="text-slate-600 leading-relaxed">
-                To deliver practical, compliant and people-focused health,
-                safety and environmental consulting that helps organisations
-                protect their people and preserve the environments in which
-                they operate.
+                To become a trusted and recognised consultancy delivering
+                excellence in Environmental Health, Occupational Health and
+                Safety, and workplace capacity building, while contributing to
+                healthier communities, safer workplaces and environmentally
+                responsible organisations.
+              </p>
+              <h2 className="text-3xl font-bold text-deep tracking-tight mt-8">Our Mission</h2>
+              <p className="text-slate-600 leading-relaxed">
+                To provide accessible, professional and evidence-informed
+                Environmental Health and OHS solutions that help organisations
+                identify and manage risks, improve compliance with applicable
+                requirements, protect employees and communities, and adopt
+                responsible operational practices.
               </p>
               <h2 className="text-3xl font-bold text-deep tracking-tight mt-8">Our Commitment</h2>
               <p className="text-slate-600 leading-relaxed">
