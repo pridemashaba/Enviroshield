@@ -38,11 +38,6 @@ export function HeroSection() {
           />
         </div>
 
-        {/* Tagline */}
-        <p className="text-lg sm:text-xl md:text-2xl lg:text-3xl text-light/90 max-w-3xl mx-auto mb-10 leading-relaxed">
-          {BRAND.tagline}
-        </p>
-
         {/* Call to action */}
         <div className="flex flex-col sm:flex-row gap-5 justify-center items-center">
 

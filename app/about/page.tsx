@@ -25,7 +25,6 @@ export default function AboutPage() {
             <p className="text-lg text-slate-600 max-w-2xl mx-auto">
               {BRAND.name} is a professional consulting practice dedicated to
               occupational health, safety and environmental management.
-              {BRAND.tagline}
             </p>
           </div>
         </div>
@@ -232,9 +231,6 @@ export default function AboutPage() {
                   &ldquo;To contribute to healthier communities, safer workplaces
                   and environmentally responsible organisations through
                   professional excellence and sustainable practices.&rdquo;
-                </p>
-                <p className="text-xs font-bold text-gold uppercase tracking-tighter">
-                  Protecting People. Preserving Environments.
                 </p>
               </div>
             </div>
