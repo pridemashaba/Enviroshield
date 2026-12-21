@@ -40,14 +40,8 @@ export const SERVICE_CONTENT: Record<ServiceId, ServiceContent> = {
     title: "Occupational Health & Safety",
     href: "/services/occupational-health-safety",
     image: {
-      src: "/images/service-ohs-dam-construction-team.jpg",
-      alt: "Construction team in hard hats, reflective overalls and gloves building a stone wall at a dam site, watched by a supervisor",
-      credit: {
-        author: "Shahir Chundra",
-        sourceUrl: "https://commons.wikimedia.org/wiki/File:Dam_construction.jpg",
-        license: "CC BY-SA 4.0",
-        licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/",
-      },
+      src: "/images/service-ohs-site-inspection.jpg",
+      alt: "Safety officer in a hard hat, high-visibility vest and work gloves completing an inspection checklist on a clipboard at an industrial site",
     },
     summary:
       "Workplace inspections, risk assessments, compliance support, safety documentation and awareness programmes designed to protect workers and meet regulatory obligations.",
@@ -130,14 +124,8 @@ export const SERVICE_CONTENT: Record<ServiceId, ServiceContent> = {
     title: "Environmental Health",
     href: "/services/environmental-health",
     image: {
-      src: "/images/service-environmental-health-greywater-sampling.jpg",
-      alt: "Environmental health researcher in protective gloves pouring a household greywater sample into a sample bottle",
-      credit: {
-        author: "Laura Kraft / SuSanA Secretariat",
-        sourceUrl: "https://commons.wikimedia.org/wiki/File:Greywater_sampling_peri_urban_areas_Nukuru_(4634602601).jpg",
-        license: "CC BY 2.0",
-        licenseUrl: "https://creativecommons.org/licenses/by/2.0/",
-      },
+      src: "/images/service-environmental-health-water-testing.jpg",
+      alt: "Environmental health practitioner in a hard hat and reflective vest examining a water sample beside a hand pump, with a testing kit and clipboard",
     },
     summary:
       "Environmental health assessments, hygiene, sanitation and waste management services that safeguard communities and natural environments.",

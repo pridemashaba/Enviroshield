@@ -1,11 +1,11 @@
 # Image credits
 
-Stock photographs used on the internal pages. Most are public domain or CC0, so attribution is not required. The two marked CC BY or CC BY-SA require a credit: it is shown on the photo wherever it appears (see `credit` in `lib/site-content.ts`), so keep it if the photo is reused. Both were resized and cropped to 1280 × 853; under CC BY-SA the cropped version is shared under the same licence. They do not show EnviroShield staff, clients or projects.
+Photographs used on the internal pages. The two service photos with people in them were supplied by the company. The other photographs are public domain or CC0, so attribution is not required. If a photo whose licence requires a credit is added later, set `credit` on it in `lib/site-content.ts` and the credit is shown on the photo. The stock photographs do not show EnviroShield staff, clients or projects.
 
 | File | Source | Author | Licence |
 | --- | --- | --- | --- |
-| service-ohs-dam-construction-team.jpg | [Dam construction.jpg](https://commons.wikimedia.org/wiki/File:Dam_construction.jpg) | Shahir Chundra | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
-| service-environmental-health-greywater-sampling.jpg | [Greywater sampling peri urban areas Nukuru (4634602601).jpg](https://commons.wikimedia.org/wiki/File:Greywater_sampling_peri_urban_areas_Nukuru_(4634602601).jpg) | Laura Kraft / SuSanA Secretariat | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) |
+| service-ohs-site-inspection.jpg | Supplied by N.M. EnviroShield Consulting | Not stated | Supplied by the company; no credit shown |
+| service-environmental-health-water-testing.jpg | Supplied by N.M. EnviroShield Consulting | Not stated | Supplied by the company (cropped to 1071 × 714); no credit shown |
 | service-training-capacity-building.jpg | [AI Classroom at Universal Ai University.jpg](https://commons.wikimedia.org/wiki/File:AI_Classroom_at_Universal_Ai_University.jpg) | ManoBV16 | CC0 |
 | industry-manufacturing.jpg | [Assembly Line (Unsplash).jpg](https://commons.wikimedia.org/wiki/File:Assembly_Line_(Unsplash).jpg) | Samuel Zeller samuelzeller | CC0 |
 | industry-construction.jpg | [AMS Metro 52 construction at Sixhaven, 2010.jpg](https://commons.wikimedia.org/wiki/File:AMS_Metro_52_construction_at_Sixhaven,_2010.jpg) | Selma Schoenmakers | CC0 |
