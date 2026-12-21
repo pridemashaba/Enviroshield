@@ -1,8 +1,6 @@
 import type { Metadata } from "next"
 import { Geist } from "next/font/google"
 import "./globals.css"
-import { Header } from "@/components/layout/header"
-import FooterWrapper from "@/components/layout/footer-wrapper"
 import { BRAND } from "@/lib/constants"
 
 const geist = Geist({ subsets: ["latin"], variable: "--font-geist" })
@@ -39,9 +37,7 @@ export default function RootLayout({
   return (
     <html lang="en" className="h-full">
       <body className={`${geist.variable} h-full antialiased bg-off-white text-slate-900`}>
-        <Header />
-        <main>{children}</main>
-        <FooterWrapper />
+        {children}
       </body>
     </html>
   )

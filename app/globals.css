@@ -7,6 +7,14 @@
   --color-gold: #C6A66A;
   --color-off-white: #F5F7F5;
 
+  /* Internal pages (components/site) */
+  --color-navy: #0B2239;
+  --color-brand: #006633;
+  --color-brand-dark: #004D26;
+  --color-brand-tint: #E9F3ED;
+  --color-lime: #98CC66;
+  --color-mist: #F4F6F8;
+
   --font-sans: var(--font-geist), var(--font-geist-fallback);
   --font-mono: var(--font-geist-mono), var(--font-geist-mono-fallback);
 
@@ -58,5 +66,25 @@ body {
   .button-submit:disabled {
     pointer-events: none;
     opacity: 0.5;
+  }
+}
+
+/* Internal pages only: scoped so the homepage is unaffected. */
+.site :focus-visible {
+  outline: 2px solid var(--color-brand);
+  outline-offset: 3px;
+}
+.site .on-dark :focus-visible {
+  outline-color: var(--color-lime);
+}
+.site summary::-webkit-details-marker {
+  display: none;
+}
+@media (prefers-reduced-motion: reduce) {
+  .site *,
+  .site *::before,
+  .site *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
   }
 }

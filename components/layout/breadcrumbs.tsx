@@ -1,42 +1,31 @@
-"use client"
-
 import Link from "next/link"
-import { usePathname } from "next/navigation"
 import { ChevronRight } from "lucide-react"
-import { cn } from "@/lib/utils"
 
 interface BreadcrumbItem {
   label: string
   href: string
 }
 
+/** The last item is the current page, so it is shown as text rather than a link. */
 export function Breadcrumbs({ items }: { items: BreadcrumbItem[] }) {
-  const pathname = usePathname()
-
   return (
-    <nav
-      className="flex items-center gap-1 text-xs text-slate-500"
-      aria-label="Breadcrumb"
-    >
-      {items.map((item, index) => {
-        const isLast = index === items.length - 1
-        const isActive = pathname === item.href
-        return (
-          <div key={item.href} className="flex items-center gap-1">
-            {!isLast && <ChevronRight className="h-3 w-3" />}
-            <Link
-              href={item.href}
-              className={cn(
-                "transition-colors hover:text-forest",
-                isActive ? "text-forest font-medium" : "text-slate-500",
-              )}
-              aria-current={isActive ? "page" : undefined}
-            >
-              {item.label}
-            </Link>
-          </div>
-        )
-      })}
+    <nav aria-label="Breadcrumb">
+      <ol className="flex flex-wrap items-center gap-x-2 gap-y-1 text-sm text-slate-300">
+        {items.map((item, index) => (
+          <li key={item.href} className="flex items-center gap-2">
+            {index > 0 && <ChevronRight className="h-3.5 w-3.5 text-slate-400" aria-hidden="true" />}
+            {index === items.length - 1 ? (
+              <span aria-current="page" className="font-medium text-white">
+                {item.label}
+              </span>
+            ) : (
+              <Link href={item.href} className="py-1 underline-offset-4 hover:text-white hover:underline">
+                {item.label}
+              </Link>
+            )}
+          </li>
+        ))}
+      </ol>
     </nav>
   )
 }
