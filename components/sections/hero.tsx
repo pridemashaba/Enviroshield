@@ -20,10 +20,10 @@ export function HeroSection() {
         {/* Large hero logo */}
         <div className="relative w-full flex items-center justify-center mb-8 md:mb-10">
           <Image
-            src="/N.M.%20ENVIROSHIELD%20CONSULTING%20(Pty)%20Ltd%20Logo-06.png"
+            src="/enviroshield-logo-white.png"
             alt={`${BRAND.name} logo`}
             width={1200}
-            height={600}
+            height={984}
             priority
             className="
               w-full

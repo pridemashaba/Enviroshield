@@ -20,9 +20,9 @@ export function Footer({ currentYear }: FooterProps) {
           <div className="col-span-2 md:col-span-1">
             <div className="flex items-center gap-2 mb-6">
               <Image
-                src="/N.M.%20ENVIROSHIELD%20CONSULTING%20(Pty)%20Ltd%20Logo-06.png"
+                src="/enviroshield-logo-white.png"
                 alt={`${BRAND.name} logo`}
-                width={160}
+                width={98}
                 height={80}
                 className="h-20 w-auto"
               />
