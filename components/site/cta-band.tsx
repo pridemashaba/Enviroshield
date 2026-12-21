@@ -13,7 +13,7 @@ export function CtaBand({
   href?: string
 }) {
   return (
-    <section className="on-dark bg-navy py-14 text-white lg:py-20">
+    <section className="on-dark bg-forest py-14 text-white lg:py-20">
       <Container className="flex flex-col gap-8 lg:flex-row lg:items-center lg:justify-between">
         <div className="max-w-2xl">
           <h2 className="text-balance text-3xl font-semibold tracking-tight">{heading}</h2>
