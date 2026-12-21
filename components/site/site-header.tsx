@@ -6,10 +6,10 @@ import Link from "next/link"
 import { usePathname } from "next/navigation"
 import { Menu, X } from "lucide-react"
 import { ButtonLink } from "@/components/site/button-link"
-import { BRAND, NAV_LINKS } from "@/lib/constants"
+import { BRAND, MENU_LINKS } from "@/lib/constants"
 import { cn } from "@/lib/utils"
 
-const LINKS = NAV_LINKS.filter((link) => link.href !== "/request-quote")
+const LINKS = MENU_LINKS
 
 export function SiteHeader() {
   const pathname = usePathname()

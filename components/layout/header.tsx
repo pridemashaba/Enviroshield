@@ -11,7 +11,7 @@ import {
 } from "lucide-react"
 import { Button } from "@/components/ui/button"
 import { cn } from "@/lib/utils"
-import { NAV_LINKS, BRAND } from "@/lib/constants"
+import { MENU_LINKS, BRAND } from "@/lib/constants"
 
 export function Header() {
   const pathname = usePathname()
@@ -37,7 +37,7 @@ export function Header() {
           </Link>
 
           <nav className="hidden md:flex items-center gap-4 text-base font-medium text-slate-600">
-            {NAV_LINKS.map((link) => {
+            {MENU_LINKS.map((link) => {
               const isActive = pathname === link.href
               return (
                 <Link
@@ -73,7 +73,7 @@ export function Header() {
       {isOpen && (
         <div className="md:hidden border-t border-slate-200 bg-white">
           <div className="px-6 pb-6 pt-4 space-y-4">
-            {NAV_LINKS.map((link) => (
+            {MENU_LINKS.map((link) => (
               <Link
                 key={link.href}
                 href={link.href}

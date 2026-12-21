@@ -55,3 +55,6 @@ export const COMPANY_CONTACT = {
 } as const
 
 export const FORMSPREE_ENDPOINT = "https://formspree.io/f/mrpkzqrn"
+
+// Links shown in the navbars. Request a Quote and Contact Us are reached through the navbar buttons instead.
+export const MENU_LINKS = NAV_LINKS.filter((link) => link.href !== "/request-quote" && link.href !== "/contact")
