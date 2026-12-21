@@ -18,7 +18,7 @@ export function PageHero({
   children: React.ReactNode
 }) {
   return (
-    <section className="on-dark border-b-4 border-brand bg-navy text-white">
+    <section className="on-dark border-b-4 border-brand bg-forest text-white">
       <Container className={cn(image && "lg:grid lg:grid-cols-2 lg:gap-14")}>
         <div className={cn("py-10 lg:py-16", !image && "max-w-4xl")}>
           <Breadcrumbs items={[{ label: "Home", href: "/" }, ...breadcrumbs]} />
