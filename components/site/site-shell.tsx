@@ -1,9 +1,7 @@
-import { Inter } from "next/font/google"
+import { inter } from "@/components/site/fonts"
 import { SiteFooter } from "@/components/site/site-footer"
 import { SiteHeader } from "@/components/site/site-header"
 import { cn } from "@/lib/utils"
-
-const inter = Inter({ subsets: ["latin"], display: "swap" })
 
 /** Header, footer and typography for every page except the homepage. */
 export function SiteShell({ children }: { children: React.ReactNode }) {
