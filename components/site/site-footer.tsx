@@ -10,11 +10,11 @@ const COMPANY_LINKS = NAV_LINKS.filter((link) => COMPANY_PATHS.includes(link.hre
 const SERVICE_LINKS = SERVICE_LIST.map((service) => ({ href: service.href, label: service.title }))
 
 const linkClass =
-  "inline-block py-1.5 text-slate-300 underline-offset-4 transition-colors hover:text-white hover:underline"
+  "inline-block py-1.5 text-slate-300 underline-offset-4 transition-colors hover:text-gold hover:underline"
 
 export function SiteFooter() {
   return (
-    <footer className="on-dark border-t border-white/10 bg-navy text-sm text-slate-300">
+    <footer className="on-dark border-t border-slate-200 bg-deep text-sm text-slate-300">
       <Container className="py-14">
         <div className="grid gap-10 sm:grid-cols-2 lg:grid-cols-[1.4fr_1fr_1fr_1.3fr]">
           <div>
@@ -36,14 +36,14 @@ export function SiteFooter() {
             <ul className="mt-3 space-y-1">
               {PHONE_NUMBERS.map((phone) => (
                 <li key={phone.href} className="flex items-center gap-3">
-                  <Phone className="h-4 w-4 shrink-0 text-lime" aria-hidden="true" />
+                  <Phone className="h-4 w-4 shrink-0 text-gold" aria-hidden="true" />
                   <a href={phone.href} className={linkClass}>
                     {phone.display}
                   </a>
                 </li>
               ))}
               <li className="flex items-start gap-3">
-                <Mail className="mt-2 h-4 w-4 shrink-0 text-lime" aria-hidden="true" />
+                <Mail className="mt-2 h-4 w-4 shrink-0 text-gold" aria-hidden="true" />
                 <a href={`mailto:${COMPANY_CONTACT.email}`} className={`${linkClass} min-w-0 wrap-anywhere`}>
                   {COMPANY_CONTACT.email}
                 </a>
