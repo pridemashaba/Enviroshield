@@ -67,8 +67,8 @@ export function SiteHeader() {
         </nav>
 
         <div className="flex items-center gap-3">
-          <ButtonLink href="/request-quote" onClick={close} className="hidden sm:inline-flex">
-            Request a Quote
+          <ButtonLink href="/contact" onClick={close} className="hidden sm:inline-flex">
+            Contact Us
           </ButtonLink>
           <button
             ref={toggleRef}
@@ -107,8 +107,8 @@ export function SiteHeader() {
             </li>
           ))}
           <li className="py-4 sm:hidden">
-            <ButtonLink href="/request-quote" onClick={close} className="flex w-full">
-              Request a Quote
+            <ButtonLink href="/contact" onClick={close} className="flex w-full">
+              Contact Us
             </ButtonLink>
           </li>
         </ul>
