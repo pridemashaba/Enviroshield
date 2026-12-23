@@ -17,11 +17,11 @@ export function HeroSection() {
 
       <div className="relative z-10 w-full max-w-[1500px] mx-auto px-4 sm:px-8 lg:px-12 py-12 text-center">
 
-        {/* Large hero logo */}
-        <div className="relative w-full flex items-center justify-center mb-8 md:mb-10">
+        {/* Large hero logo. It is the page's main heading: its alt text is the heading text. */}
+        <h1 className="relative w-full flex items-center justify-center mb-8 md:mb-10">
           <Image
             src="/enviroshield-logo-white.png"
-            alt={`${BRAND.name} logo`}
+            alt={`${BRAND.name} – ${BRAND.tagline}`}
             width={1200}
             height={984}
             priority
@@ -36,7 +36,7 @@ export function HeroSection() {
               drop-shadow-2xl
             "
           />
-        </div>
+        </h1>
 
         {/* Call to action */}
         <div className="flex flex-col sm:flex-row gap-5 justify-center items-center">

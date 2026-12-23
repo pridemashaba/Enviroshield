@@ -1,26 +1,17 @@
-import { MetadataRoute } from "next"
+import type { MetadataRoute } from "next"
+import { PUBLIC_PAGES, absoluteUrl } from "@/lib/seo"
 
-const baseUrl = "https://enviroshield.co.za"
-
+/**
+ * https://www.nmenviroshield.co.za/sitemap.xml
+ *
+ * Lists every public page at its canonical address with the date its content
+ * last changed (see PUBLIC_PAGES in lib/seo.ts). The dates are fixed values,
+ * not the time of the request, so the file is built once at deploy time and
+ * does not tell search engines that every page changes every day.
+ */
 export default function sitemap(): MetadataRoute.Sitemap {
-  const routes = [
-    "",
-    "/about",
-    "/services",
-    "/services/occupational-health-safety",
-    "/services/environmental-health",
-    "/services/training-capacity-building",
-    "/industries",
-    "/approach",
-    "/business-model",
-    "/request-quote",
-    "/contact",
-  ]
-
-  return routes.map((route) => ({
-    url: `${baseUrl}${route}`,
-    lastModified: new Date().toISOString(),
-    changeFrequency: "monthly",
-    priority: route === "" ? 1 : 0.8,
+  return PUBLIC_PAGES.map((page) => ({
+    url: absoluteUrl(page.path),
+    lastModified: page.lastModified,
   }))
 }

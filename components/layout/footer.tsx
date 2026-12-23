@@ -108,6 +108,9 @@ export function Footer({ currentYear }: FooterProps) {
             <Link href="/request-quote" className="hover:text-gold transition-colors">
               Request a Quote
             </Link>
+            <Link href="/cookie-policy" className="hover:text-gold transition-colors">
+              Cookie Policy
+            </Link>
           </div>
         </div>
       </div>

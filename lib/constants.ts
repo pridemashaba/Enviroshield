@@ -58,3 +58,9 @@ export const FORMSPREE_ENDPOINT = "https://formspree.io/f/mrpkzqrn"
 
 // Links shown in the navbars. Contact Us is reached through the navbar button instead.
 export const MENU_LINKS = NAV_LINKS.filter((link) => link.href !== "/request-quote" && link.href !== "/contact")
+
+/**
+ * The cookie that remembers a visitor has closed the cookie notice. It is the
+ * only cookie the site sets: keep the Cookie Policy page in step with it.
+ */
+export const COOKIE_NOTICE_COOKIE = "nmes_cookie_notice"

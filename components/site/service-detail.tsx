@@ -3,8 +3,10 @@ import { ArrowRight, ChevronDown } from "lucide-react"
 import { ButtonLink } from "@/components/site/button-link"
 import { CtaBand } from "@/components/site/cta-band"
 import { EngagementSteps } from "@/components/site/engagement-steps"
+import { JsonLd } from "@/components/site/json-ld"
 import { PageHero } from "@/components/site/page-hero"
 import { CheckList, Section, SectionHeading } from "@/components/site/section"
+import { serviceJsonLd } from "@/lib/seo"
 import { INDUSTRY_LIST, SERVICE_CONTENT, quoteHref, type ServiceId } from "@/lib/site-content"
 
 /** Shared layout for the three service pages. The content lives in lib/site-content.ts. */
@@ -15,6 +17,7 @@ export function ServiceDetail({ id }: { id: ServiceId }) {
 
   return (
     <>
+      <JsonLd data={serviceJsonLd(service)} />
       <PageHero
         title={service.title}
         breadcrumbs={[

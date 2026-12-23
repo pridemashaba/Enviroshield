@@ -9,7 +9,7 @@ import { SERVICE_LIST } from "@/lib/site-content"
 
 export const metadata = pageMetadata(
   "About Us",
-  "EnviroShield Consulting is a professional consultancy in environmental health, occupational health and safety, and training. Read about our vision, values and founder.",
+  "EnviroShield Consulting is a consultancy in environmental health, occupational health and safety, and training. Read about our vision, values and founder.",
   "/about",
 )
 

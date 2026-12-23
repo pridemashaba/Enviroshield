@@ -53,12 +53,15 @@ export function SiteFooter() {
         </div>
         <div className="mt-12 flex flex-col gap-3 border-t border-white/15 pt-6 sm:flex-row sm:items-center sm:justify-between">
           <p>&copy; 2026 {BRAND.name} All rights reserved.</p>
-          <div className="flex gap-6">
+          <div className="flex flex-wrap gap-x-6">
             <Link href="/request-quote" className={linkClass}>
               Request a Quote
             </Link>
             <Link href="/contact" className={linkClass}>
               Contact Us
+            </Link>
+            <Link href="/cookie-policy" className={linkClass}>
+              Cookie Policy
             </Link>
           </div>
         </div>
