@@ -48,7 +48,7 @@ export const SERVICES = [
 ] as const
 
 export const COMPANY_CONTACT = {
-  email: "nmenviroshieldconsulting@gmail.com",
+  email: "admin@nmenviroshield.co.za",
   phone: "081 856 0834 / 062 097 2336",
   address: null as string | null,
   city: null as string | null,

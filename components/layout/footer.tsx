@@ -3,9 +3,8 @@
 import Link from "next/link"
 import Image from "next/image"
 import { Mail, Phone } from "lucide-react"
-import { BRAND } from "@/lib/constants"
+import { BRAND, COMPANY_CONTACT } from "@/lib/constants"
 
-const COMPANY_EMAIL = "nmenviroshieldconsulting@gmail.com"
 const COMPANY_PHONE = "081 856 0834 / 062 097 2336"
 
 interface FooterProps {
@@ -92,8 +91,8 @@ export function Footer({ currentYear }: FooterProps) {
               </li>
               <li className="flex items-center gap-3">
                 <Mail className="mt-1 h-4 w-4 text-gold" />
-                <a href="mailto:nmenviroshieldconsulting@gmail.com" className="hover:text-gold transition-colors">
-                  {COMPANY_EMAIL}
+                <a href={`mailto:${COMPANY_CONTACT.email}`} className="hover:text-gold transition-colors">
+                  {COMPANY_CONTACT.email}
                 </a>
               </li>
             </ul>
